@@ -1,0 +1,50 @@
+/* RESET BASICO */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ELEMENTOS BASE */
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  line-height: 1.4;
+}
+
+/* LISTAS Y ENLACES */
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* TABLAS */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* IMAGENES */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* FORMULARIOS */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}

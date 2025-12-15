@@ -1,0 +1,255 @@
+/* BASE */
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: #4aa3df;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+header nav ul li {
+  display: inline-block;
+  margin-left: 1.5rem;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+/* CONTENEDOR GENERAL */
+#box {
+  width: 96%;
+  margin: 2rem auto;
+  display: flex;
+  gap: 2%;
+}
+
+/* COLUMNA IZQUIERDA */
+#railLeft {
+  width: 20%;
+}
+
+.alertLeft {
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+}
+
+.alertLeft strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.alertLeft a {
+  color: #4aa3df;
+  text-decoration: none;
+}
+
+.great {
+  background: #fff;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.great h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 0.4rem;
+}
+
+/* MENSAJES RECIENTES */
+#recentMessageList li {
+  position: relative;
+  padding-left: 3rem;
+  margin-bottom: 1rem;
+}
+
+.blockIcon {
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  width: 2rem;
+}
+
+
+/* COLUMNA CENTRAL */
+#middle {
+  width: 56%;
+  background: #fff;
+  padding: 2rem;
+}
+
+.breadcrumb {
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.breadcrumb a {
+  color: #4aa3df;
+  text-decoration: none;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* EMPRESA / CLIENTE (ambos flotantes) */
+#company,
+#clientInfo {
+  width: 45%;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+#company {
+  float: left;
+}
+
+#clientInfo {
+  float: right;
+  text-align: right;
+}
+
+hr {
+  clear: both;
+  margin: 2rem 0;
+}
+
+/* TABLA */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  font-size: 0.8rem;
+  border-bottom: 2px solid #ddd;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+tbody td {
+  padding: 0.8rem 0.5rem;
+  vertical-align: top;
+  font-size: 0.85rem;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody img {
+  max-width: 30%;
+  height: auto;
+}
+
+/* BOTON */
+.SendButton {
+  display: block;
+  width: fit-content;
+  background: #4aa3df;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  margin-top: 1.5rem;
+}
+
+/* ASIDE DERECHO */
+aside {
+  width: 20%;
+}
+
+/* CAMBIOS SEMANALES */
+#chList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.chNumber {
+  background: #4aa3df;
+  color: #fff;
+  width: 2.5rem;
+  height: 2.5rem;
+  line-height: 2.5rem;
+  text-align: center;
+  margin-right: 0.8rem;
+  font-weight: bold;
+}
+
+/* MEJORES VENDEDORES */
+#sellList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.boxBook {
+  max-width: 25%;
+  height: auto;
+  display: block;
+}
+
+.bookTitle a {
+  font-size: 0.85rem;
+  color: #4aa3df;
+  text-decoration: none;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  #box {
+    flex-direction: column;
+  }
+
+  #railLeft,
+  #middle,
+  aside {
+    width: 100%;
+  }
+
+  #company,
+  #clientInfo {
+    float: none;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 1rem;
+  }
+}
+
+/* FORZAR COLUMNA IZQUIERDA */
+#railLeft {
+  order: 1;
+}
+
+#middle {
+  order: 2;
+}
+
+aside {
+  order: 3;
+}
